@@ -18,6 +18,7 @@
     * [Java style rules][java style rules]
     * [XML style rules][xml style rules]
     * [Tests style rules][tests style rules]
+* [Pull requests][home]
 * [Architecture][home]
   * [MVP][home]
   * [Tracks][home]
