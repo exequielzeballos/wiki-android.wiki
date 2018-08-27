@@ -26,14 +26,14 @@
 * [Tips][home]
 * [Problemas conocidos][home]
 
-[home]: https://github.com/exequielzeballos/curso-git/wiki
-[workflow]: https://github.com/exequielzeballos/curso-git/wiki/Workflow
-[gitflow]: https://github.com/exequielzeballos/curso-git/wiki/GitFlow
-[forkedFlow]: https://github.com/exequielzeballos/curso-git/wiki/Forking-workflow
-[diaadia]: https://github.com/exequielzeballos/curso-git/wiki/D%C3%ADa-a-d%C3%ADa
-[code-guidelines]: https://github.com/exequielzeballos/curso-git/wiki/Code-Styele-Guidelines
-[file naming]: https://github.com/exequielzeballos/curso-git/wiki/File-naming
-[java languaje rules]: https://github.com/exequielzeballos/curso-git/wiki/Java-language-rules
-[java style rules]: https://github.com/exequielzeballos/curso-git/wiki/Java-language-styles
-[xml style rules]: https://github.com/exequielzeballos/curso-git/wiki/XML-style-rules
-[tests style rules]: https://github.com/exequielzeballos/curso-git/wiki/Test-style-rules
+[home]: https://github.com/exequielzeballos/curso-git/wiki-android/wiki
+[workflow]: https://github.com/exequielzeballos/wiki-android/wiki/Workflow
+[gitflow]: https://github.com/exequielzeballos/wiki-android/wiki/GitFlow
+[forkedFlow]: https://github.com/exequielzeballos/wiki-android/wiki/Forking-workflow
+[diaadia]: https://github.com/exequielzeballos/wiki-android/wiki/D%C3%ADa-a-d%C3%ADa
+[code-guidelines]: https://github.com/exequielzeballos/wiki-android/wiki/Code-Styele-Guidelines
+[file naming]: https://github.com/exequielzeballos/wiki-android/wiki/File-naming
+[java languaje rules]: https://github.com/exequielzeballos/wiki-android/wiki/Java-language-rules
+[java style rules]: https://github.com/exequielzeballos/wiki-android/wiki/Java-language-styles
+[xml style rules]: https://github.com/exequielzeballos/wiki-android/wiki/XML-style-rules
+[tests style rules]: https://github.com/exequielzeballos/wiki-android/wiki/Test-style-rules
