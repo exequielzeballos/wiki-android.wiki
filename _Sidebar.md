@@ -26,7 +26,7 @@
 * [Tips][home]
 * [Problemas conocidos][home]
 
-[home]: https://github.com/exequielzeballos/curso-git/wiki-android/wiki
+[home]: https://github.com/exequielzeballos/wiki-android/wiki
 [workflow]: https://github.com/exequielzeballos/wiki-android/wiki/Workflow
 [gitflow]: https://github.com/exequielzeballos/wiki-android/wiki/GitFlow
 [forkedFlow]: https://github.com/exequielzeballos/wiki-android/wiki/Forking-workflow
