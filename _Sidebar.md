@@ -2,6 +2,7 @@
 * [Home-Checkout][home]
 * [Primera instalación][home]
   * [Android Studio][home]
+    * [Android Studio setup][home]
     * [Plugins][home]
   * [Git][home]
     * [Consola][home]
