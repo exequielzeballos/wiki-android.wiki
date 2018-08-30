@@ -14,6 +14,7 @@
   * [Día a día][diaadia]
 * [Code-guidelines][code-guidelines]
   * [File naming][file naming]
+  * [Políticas de código][políticas-de-codigo]
   * [Code guidelines][code-guidelines]
     * [Java languaje rules][java languaje rules]
     * [Java style rules][java style rules]
@@ -39,3 +40,4 @@
 [java style rules]: https://github.com/exequielzeballos/wiki-android/wiki/Java-language-styles
 [xml style rules]: https://github.com/exequielzeballos/wiki-android/wiki/XML-style-rules
 [tests style rules]: https://github.com/exequielzeballos/wiki-android/wiki/Test-style-rules
+[politicas-de-codigo]: https://github.com/exequielzeballos/wiki-android/wiki/politicas-de-codigo
